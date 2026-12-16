@@ -11,4 +11,7 @@ app.use(express.json());
 app.use('/users', userRoutes);
 app.use('/posts', postRoutes);
 
-app.listen(port, () => console.log(`\x1b[34mMain app listening at http://localhost:${port}\x1b[0m`));
+app.listen(port, error => {
+  if (error) throw error;
+  console.log(`\x1b[34mMain app listening at http://localhost:${port}\x1b[0m`);
+});

@@ -57,8 +57,8 @@ Imports inside and between features are relative and keep the `.ts` extension. T
 
 ## Scripts
 
-| Command         | Description                                                      |
-| --------------- | ---------------------------------------------------------------- |
-| `npm run dev`   | Run `src/app.ts` with Node and restart on save                   |
-| `npm run build` | Compile `src/` to JavaScript in `dist/`                          |
-| `npm start`     | Build first, then run `dist/app.js` with `.env.production.local` |
+| Command         | Description                                                          |
+| --------------- | -------------------------------------------------------------------- |
+| `npm run dev`   | Run `src/app.ts` with Node and restart on save                       |
+| `npm run build` | Compile `src/` to JavaScript in `dist/`                              |
+| `npm start`     | Run `dist/app.js` after `npm run build` with `.env.production.local` |
