@@ -284,4 +284,7 @@ app.get('/posts/:id', getPostById);
 app.put('/posts/:id', updatePost);
 app.delete('/posts/:id', deletePost);
 
-app.listen(port, () => console.log(`\x1b[34mMain app listening at http://localhost:${port}\x1b[0m`));
+app.listen(port, error => {
+  if (error) throw error;
+  console.log(`\x1b[34mMain app listening at http://localhost:${port}\x1b[0m`);
+});
